@@ -1,0 +1,15 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 70px;
+}
+
+section {
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: 10px;
+}
